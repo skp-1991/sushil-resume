@@ -1,73 +1,844 @@
 <!DOCTYPE html>
-<html lang="en-US">
-  <head>
+<html lang="en" data-theme="dark">
+<head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101622">
+    <meta name="description" content="Sushil Kumar Pandey — Senior Website Designer, WordPress and Frontend Developer. Explore my portfolio, technical skills and experience.">
+    <title>Sushil Kumar Pandey | Senior Website Designer</title>
+    <script>
+        // Restore appearance before the first paint; storage may be disabled.
+        try {
+            if (localStorage.getItem('sp-theme') === 'light') {
+                document.documentElement.dataset.theme = 'light';
+            }
+        } catch (error) { /* Use the default appearance. */ }
+    </script>
 
-  </head>
-  <body>
-    <div class="container-lg px-3 my-5 markdown-body">
-      
-      <h1><a href="https://skp-1991.github.io/sushilpandey.github.io/">sushilpandey.github.io</a></h1>
-      
+    <!-- Fonts and styles: load the original global CSS first. -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="assets/global.css">
+    <link rel="stylesheet" href="assets/portfolio.css">
+    <script src="assets/portfolio.js" defer></script>
+</head>
+<body id="top">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress-bar"></span></div>
 
-      <h1 id="sushil-kumar-pandey">Sushil Kumar Pandey</h1>
+    <!-- Header -->
+    <header class="site-header" id="site-header">
+        <div class="containerBox">
+            <div class="rowBox faicenter fjcsb header-row">
+                <div class="col3 brand-col">
+                    <a class="brand dflex faicenter" href="#top" aria-label="Sushil Kumar Pandey home">
+                        <span class="brand-mark">SP<span>.</span></span>
+                        <span class="brand-text">Sushil Pandey<small>Web designer &amp; developer</small></span>
+                    </a>
+                </div>
+                <div class="col9 navigation-col">
+                    <div class="header-tools">
+                        <div class="language-control">
+                            <button type="button" class="header-control language-trigger notranslate" id="language-toggle" aria-expanded="false" aria-controls="language-panel" aria-label="Change language" title="Change language" translate="no">
+                                <span class="globe-icon" aria-hidden="true"></span>
+                                <span id="language-label">EN</span>
+                                <span class="control-chevron" aria-hidden="true"></span>
+                            </button>
+                            <div class="language-panel notranslate" id="language-panel" translate="no" hidden>
+                                <p class="language-heading">Google Translate</p>
+                                <div id="google_translate_element" class="google-widget notranslate" translate="no"></div>
+                                <p id="google-status" class="language-status" role="status" aria-live="polite">Loading Google Translate…</p>
+                                <button type="button" id="google-load" class="google-load" hidden>Retry Google Translate</button>
+                                <button type="button" id="reset-translation" class="language-reset" hidden>Reset translation</button>
+                                <a id="google-web-link" class="text-link" target="_blank" rel="noopener noreferrer" hidden>Open website in Google Translate</a>
+                            </div>
+                        </div>
+                        <button class="theme-toggle header-control notranslate" id="theme-toggle" translate="no" type="button" aria-pressed="false" aria-label="Switch to light mode" title="Switch to light mode">
+                            <span id="theme-icon" aria-hidden="true">☀</span>
+                            <span id="theme-label">Light</span>
+                        </button>
+                    </div>
+                    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-controls="main-nav" aria-expanded="false">
+                        <span></span><span></span><span></span>
+                    </button>
+                    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+                        <a href="#about">About</a>
+                        <a href="#projects">Work</a>
+                        <a href="#skills">Skills</a>
+                        <a href="#experience">Experience</a>
+                        <a href="#education">Education</a>
+                        <a class="btn btn-small" href="#contact">Contact</a>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </header>
 
-<table>
-  <tbody>
-    <tr>
-      <td>Sr. Web Designer</td>
-      <td>Frontend Developer</td>
-      <td>WordPress Developer</td>
-    </tr>
-  </tbody>
-</table>
+    <nav class="chapter-rail" aria-label="Page sections">
+        <a href="#home" aria-label="Home" aria-current="location"><span>Home</span></a>
+        <a href="#about" aria-label="About"><span>About</span></a>
+        <a href="#projects" aria-label="Projects"><span>Projects</span></a>
+        <a href="#skills" aria-label="Skills"><span>Skills</span></a>
+        <a href="#experience" aria-label="Experience"><span>Experience</span></a>
+        <a href="#education" aria-label="Education"><span>Education</span></a>
+        <a href="#contact" aria-label="Contact"><span>Contact</span></a>
+    </nav>
+    <main id="main">
+        <!-- Hero -->
+        <section class="hero chapter" id="home" aria-labelledby="hero-title">
+            <div class="hero-grid" aria-hidden="true"></div><div class="hero-orbit" aria-hidden="true"></div>
+            <div class="containerBox">
+                <div class="rowBox faicenter hero-row">
+                    <div class="col7 hero-copy">
+                        <p class="eyebrow mb20 hero-eyebrow"><span class="status-mark" aria-hidden="true"></span>Senior Website Designer</p>
+                        <h1 id="hero-title">Sushil Kumar<br><span>Pandey.</span></h1>
+                        <h2 class="hero-role mt20">WordPress &amp; Frontend Developer</h2>
+                        <p class="hero-description mt20">I build responsive, high-performance websites that blend thoughtful design, clean code and seamless user experiences.</p>
+                        <div class="hero-actions dflex fwrap faicenter mt30">
+                            <a class="btn" href="#projects">Explore my work</a>
+                            <a class="btn btn-outline" href="assets/sushil-kumar-pandey-resume.pdf" download>Download Resume</a>
+                        </div>
+                        <div class="hero-links dflex faicenter fwrap mt30">
+                            <span>Noida, Uttar Pradesh, India</span>
+                            <a href="https://www.linkedin.com/in/sushil-kumar-pandey-13740256/" target="_blank" rel="noopener noreferrer">LinkedIn profile</a>
+                        </div>
+                    </div>
+                    <div class="col5 hero-visual-col">
+                        <figure class="hero-visual" id="hero-visual">
+                            <div class="portrait-media">
+                                <img class="hero-photo" src="assets/sushil-professional.png" width="1122" height="1402" alt="Studio-style edited portrait of Sushil Kumar Pandey" fetchpriority="high">
+                            </div>
+                        </figure>
+                    </div>
+                </div>
+                <div class="rowBox faicenter stats-row">
+                    <div class="col3 stat reveal">
+                        <strong><span data-count="9">10</span>+</strong>
+                        <p>Years of experience</p>
+                    </div>
+                    <div class="col3 stat reveal" data-delay="1">
+                        <strong><span data-count="100">100</span>+</strong>
+                        <p>Websites built</p>
+                    </div>
+                    <div class="col3 stat reveal" data-delay="2">
+                        <strong><span data-count="5">5</span></strong>
+                        <p>JS frameworks</p>
+                    </div>
+                    <div class="col3 stat stat-last reveal" data-delay="3">
+                        <strong>WordPress</strong>
+                        <p>&amp; frontend development</p>
+                    </div>
+                </div>
+                <div class="rowBox faicenter hero-bottom">
+                    <div class="col12">
+                        <a class="scroll-cue" href="#about"><span class="scroll-mouse" aria-hidden="true"></span>Scroll to explore</a>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-<h2 id="about-me">About Me</h2>
-<p>I have 10+ years of experience in frontend development and web design, working with HTML5, CSS3, JavaScript (ES6+), jQuery, Bootstrap, React.js, Vue.js, and Next.js. I have developed and maintained 100+ websites, focusing on responsive design, user experience, performance, and clean code. I am applying for this position to utilize my technical expertise, contribute to innovative projects, and further grow my skills in modern JavaScript development while delivering high-quality frontend solutions.</p>
+        <!-- About -->
+        <section class="section-space chapter about" id="about">
+            <div class="containerBox">
+                <div class="rowBox about-row">
+                    <div class="col5 reveal">
+                        <p class="eyebrow mb15">About me</p>
+                        <h2 class="section-title">A designer's eye.<br>A developer's <span>mindset.</span></h2>
+                    </div>
+                    <div class="col7 reveal" data-delay="1">
+                        <div class="about-copy">
+                            <p>I'm a Senior WordPress &amp; Frontend Developer with over nine years of experience building responsive, high-performance websites. I've worked on 100+ websites across healthcare, e-commerce, education, real estate, finance and other industries.</p>
+                            <p>My work bridges design and development: translating Figma, XD, PSD and PDF concepts into pixel-perfect, SEO-friendly, mobile-responsive websites, developing reusable components and optimizing the user experience.</p>
+                        </div>
+                        <div class="tag-list mt30">
+                            <span>Responsive design</span>
+                            <span>Pixel-perfect development</span>
+                            <span>SEO-friendly builds</span>
+                            <span>Performance optimization</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-<h2 id="skills">Skills</h2>
-<ul>
-  <li>CMS &amp; Page Builders :: WordPress, WooCommerce, Elementor Pro, Divi Builder, Advanced Custom Fields (ACF)</li>
-  <li>Frontend Development :: HTML5, CSS3, JavaScript (ES6+), jQuery, Bootstrap, Responsive Design, CSS Grid, Flexbox, SASS, LESS</li>
-  <li>JS Frameworks :: React.js, Vue.js, Next.js, Nuxt.js, Angular</li>
-  <li>UI / Design Tools :: Figma, Adobe Photoshop, Adobe Illustrator, Adobe XD</li>
-  <li>Development Tools :: Git, GitHub, VS Code, Chrome DevTools, Lighthouse, cPanel, FileZilla</li>
-</ul>
+        <!-- Selected work and categorized project links -->
+        <section class="section-space chapter projects" id="projects">
+            <div class="containerBox">
+                <div class="rowBox section-heading faicenter">
+                    <div class="col7 reveal">
+                        <p class="eyebrow mb15">Selected work</p>
+                        <h2 class="section-title">Built for the <span>web.</span></h2>
+                    </div>
+                    <div class="col5 reveal" data-delay="1">
+                        <p class="section-intro">Explore live website screenshots and projects across frontend frameworks, WordPress, Elementor and custom development.</p>
+                    </div>
+                </div>
+                <div class="rowBox gallery-controls">
+                    <div class="col12 reveal">
+                        <div class="filters dflex fwrap" role="group" aria-label="Filter projects by technology">
+                            <button type="button" class="filter active" data-filter="all" aria-pressed="true">All projects</button>
+                            <button type="button" class="filter" data-filter="framework" aria-pressed="false">JS frameworks</button>
+                            <button type="button" class="filter" data-filter="wordpress" aria-pressed="false">WordPress</button>
+                            <button type="button" class="filter" data-filter="elementor" aria-pressed="false">Elementor</button>
+                            <button type="button" class="filter" data-filter="commerce" aria-pressed="false">WooCommerce</button>
+                            <button type="button" class="filter" data-filter="custom" aria-pressed="false">HTML / CSS</button>
+                        </div>
+                        <p class="sr-only" id="filter-status" role="status" aria-live="polite"></p>
+                    </div>
+                </div>
+                <div class="rowBox featured-row screenshot-gallery mt20" id="screenshot-gallery" data-filter="all">
+                    <div class="col12 screenshot-col feature-project reveal" data-category="framework" data-delay="0">
+                        <article class="project-card hover-card">
+                            <button class="project-preview" type="button" aria-label="Enlarge SMILEPRO Orthodontics website screenshot" data-project="SMILEPRO Orthodontics">
+                                <span class="browser-strip" aria-hidden="true"><span class="browser-dots"><i></i><i></i><i></i></span><span>smileproortho.com</span><span class="browser-pip">⤢</span></span>
+                                <span class="preview-image">
+                                    <img src="assets/projects/smilepro.jpg" alt="SMILEPRO Orthodontics website screenshot" width="1348" height="926" loading="lazy" decoding="async">
+                                    <span class="preview-overlay"><span>Enlarge preview</span> <span aria-hidden="true">⤢</span></span>
+                                </span>
+                            </button>
+                            <div class="project-card-body">
+                                <p class="project-category"><span class="technology-dot" aria-hidden="true"></span>Nuxt.js</p>
+                                <h3>SMILEPRO Orthodontics</h3>
+                                <p class="project-summary">An orthodontic practice website using the Nuxt.js frontend framework.</p>
+                                <a class="text-link" href="https://www.smileproortho.com/" target="_blank" rel="noopener noreferrer">Visit website</a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col12 screenshot-col feature-project feature-reverse reveal" data-category="wordpress" data-delay="1">
+                        <article class="project-card hover-card">
+                            <button class="project-preview" type="button" aria-label="Enlarge SEO Resellers Canada website screenshot" data-project="SEO Resellers Canada">
+                                <span class="browser-strip" aria-hidden="true"><span class="browser-dots"><i></i><i></i><i></i></span><span>seoresellerscanada.ca</span><span class="browser-pip">⤢</span></span>
+                                <span class="preview-image">
+                                    <img src="assets/projects/seo-resellers.jpg" alt="SEO Resellers Canada website screenshot" width="1348" height="926" loading="lazy" decoding="async">
+                                    <span class="preview-overlay"><span>Enlarge preview</span> <span aria-hidden="true">⤢</span></span>
+                                </span>
+                            </button>
+                            <div class="project-card-body">
+                                <p class="project-category"><span class="technology-dot" aria-hidden="true"></span>WordPress</p>
+                                <h3>SEO Resellers Canada</h3>
+                                <p class="project-summary">A WordPress website for a digital marketing and SEO services business.</p>
+                                <a class="text-link" href="https://seoresellerscanada.ca/" target="_blank" rel="noopener noreferrer">Visit website</a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col4 screenshot-col reveal" data-category="custom" data-delay="2">
+                        <article class="project-card hover-card">
+                            <button class="project-preview" type="button" aria-label="Enlarge HiFi Racks website screenshot" data-project="HiFi Racks">
+                                <span class="browser-strip" aria-hidden="true"><span class="browser-dots"><i></i><i></i><i></i></span><span>hifiracks.in</span><span class="browser-pip">⤢</span></span>
+                                <span class="preview-image">
+                                    <img src="assets/projects/hifi-racks.jpg" alt="HiFi Racks website screenshot" width="1348" height="926" loading="lazy" decoding="async">
+                                    <span class="preview-overlay"><span>Enlarge preview</span> <span aria-hidden="true">⤢</span></span>
+                                </span>
+                            </button>
+                            <div class="project-card-body">
+                                <p class="project-category"><span class="technology-dot" aria-hidden="true"></span>HTML / CSS</p>
+                                <h3>HiFi Racks</h3>
+                                <a class="text-link" href="https://hifiracks.in/" target="_blank" rel="noopener noreferrer">Visit website</a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col4 screenshot-col reveal" data-category="wordpress" data-delay="0">
+                        <article class="project-card hover-card">
+                            <button class="project-preview" type="button" aria-label="Enlarge Mista Hiya Corp website screenshot" data-project="Mista Hiya Corp">
+                                <span class="browser-strip" aria-hidden="true"><span class="browser-dots"><i></i><i></i><i></i></span><span>mistahiyacorp.com</span><span class="browser-pip">⤢</span></span>
+                                <span class="preview-image">
+                                    <img src="assets/projects/mistahiya.jpg" alt="Mista Hiya Corp website screenshot" width="1348" height="926" loading="lazy" decoding="async">
+                                    <span class="preview-overlay"><span>Enlarge preview</span> <span aria-hidden="true">⤢</span></span>
+                                </span>
+                            </button>
+                            <div class="project-card-body">
+                                <p class="project-category"><span class="technology-dot" aria-hidden="true"></span>WordPress</p>
+                                <h3>Mista Hiya Corp</h3>
+                                <a class="text-link" href="https://www.mistahiyacorp.com/" target="_blank" rel="noopener noreferrer">Visit website</a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col4 screenshot-col reveal" data-category="elementor" data-delay="1">
+                        <article class="project-card hover-card">
+                            <button class="project-preview" type="button" aria-label="Enlarge Blossom Smiles Dental website screenshot" data-project="Blossom Smiles Dental">
+                                <span class="browser-strip" aria-hidden="true"><span class="browser-dots"><i></i><i></i><i></i></span><span>blossomsmilesdental.com</span><span class="browser-pip">⤢</span></span>
+                                <span class="preview-image">
+                                    <img src="assets/projects/blossom-smiles.jpg" alt="Blossom Smiles Dental website screenshot" width="1348" height="926" loading="lazy" decoding="async">
+                                    <span class="preview-overlay"><span>Enlarge preview</span> <span aria-hidden="true">⤢</span></span>
+                                </span>
+                            </button>
+                            <div class="project-card-body">
+                                <p class="project-category"><span class="technology-dot" aria-hidden="true"></span>Elementor Pro</p>
+                                <h3>Blossom Smiles Dental</h3>
+                                <a class="text-link" href="https://blossomsmilesdental.com/Dentist-L7N-3L1/" target="_blank" rel="noopener noreferrer">Visit website</a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col4 screenshot-col reveal" data-category="custom" data-delay="2">
+                        <article class="project-card hover-card">
+                            <button class="project-preview" type="button" aria-label="Enlarge Advus Partners website screenshot" data-project="Advus Partners">
+                                <span class="browser-strip" aria-hidden="true"><span class="browser-dots"><i></i><i></i><i></i></span><span>advuspartners.com</span><span class="browser-pip">⤢</span></span>
+                                <span class="preview-image">
+                                    <img src="assets/projects/advus.jpg" alt="Advus Partners website screenshot" width="1363" height="936" loading="lazy" decoding="async">
+                                    <span class="preview-overlay"><span>Enlarge preview</span> <span aria-hidden="true">⤢</span></span>
+                                </span>
+                            </button>
+                            <div class="project-card-body">
+                                <p class="project-category"><span class="technology-dot" aria-hidden="true"></span>HTML / CSS</p>
+                                <h3>Advus Partners</h3>
+                                <a class="text-link" href="https://advuspartners.com/" target="_blank" rel="noopener noreferrer">Visit website</a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col4 screenshot-col reveal" data-category="wordpress" data-delay="0">
+                        <article class="project-card hover-card">
+                            <button class="project-preview" type="button" aria-label="Enlarge White Rock Orthodontics website screenshot" data-project="White Rock Orthodontics">
+                                <span class="browser-strip" aria-hidden="true"><span class="browser-dots"><i></i><i></i><i></i></span><span>whiterockorthodontics.com</span><span class="browser-pip">⤢</span></span>
+                                <span class="preview-image">
+                                    <img src="assets/projects/white-rock.jpg" alt="White Rock Orthodontics website screenshot" width="1348" height="926" loading="lazy" decoding="async">
+                                    <span class="preview-overlay"><span>Enlarge preview</span> <span aria-hidden="true">⤢</span></span>
+                                </span>
+                            </button>
+                            <div class="project-card-body">
+                                <p class="project-category"><span class="technology-dot" aria-hidden="true"></span>WordPress</p>
+                                <h3>White Rock Orthodontics</h3>
+                                <a class="text-link" href="https://whiterockorthodontics.com/" target="_blank" rel="noopener noreferrer">Visit website</a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col4 screenshot-col reveal" data-category="elementor" data-delay="1">
+                        <article class="project-card hover-card">
+                            <button class="project-preview" type="button" aria-label="Enlarge Baluke website screenshot" data-project="Baluke">
+                                <span class="browser-strip" aria-hidden="true"><span class="browser-dots"><i></i><i></i><i></i></span><span>baluke.com</span><span class="browser-pip">⤢</span></span>
+                                <span class="preview-image">
+                                    <img src="assets/projects/baluke.jpg" alt="Baluke website screenshot" width="1348" height="926" loading="lazy" decoding="async">
+                                    <span class="preview-overlay"><span>Enlarge preview</span> <span aria-hidden="true">⤢</span></span>
+                                </span>
+                            </button>
+                            <div class="project-card-body">
+                                <p class="project-category"><span class="technology-dot" aria-hidden="true"></span>Elementor Pro</p>
+                                <h3>Baluke</h3>
+                                <a class="text-link" href="https://baluke.com/" target="_blank" rel="noopener noreferrer">Visit website</a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col6 screenshot-col reveal" data-category="custom" data-delay="2">
+                        <article class="project-card hover-card">
+                            <button class="project-preview" type="button" aria-label="Enlarge Door Valley website screenshot" data-project="Door Valley">
+                                <span class="browser-strip" aria-hidden="true"><span class="browser-dots"><i></i><i></i><i></i></span><span>doorvalley.co.uk</span><span class="browser-pip">⤢</span></span>
+                                <span class="preview-image">
+                                    <img src="assets/projects/door-valley.jpg" alt="Door Valley website screenshot" width="1348" height="926" loading="lazy" decoding="async">
+                                    <span class="preview-overlay"><span>Enlarge preview</span> <span aria-hidden="true">⤢</span></span>
+                                </span>
+                            </button>
+                            <div class="project-card-body">
+                                <p class="project-category"><span class="technology-dot" aria-hidden="true"></span>HTML / CSS</p>
+                                <h3>Door Valley</h3>
+                                <a class="text-link" href="https://www.doorvalley.co.uk/" target="_blank" rel="noopener noreferrer">Visit website</a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col6 screenshot-col reveal" data-category="wordpress" data-delay="0">
+                        <article class="project-card hover-card">
+                            <button class="project-preview" type="button" aria-label="Enlarge Winning Orthodontic Smiles website screenshot" data-project="Winning Orthodontic Smiles">
+                                <span class="browser-strip" aria-hidden="true"><span class="browser-dots"><i></i><i></i><i></i></span><span>winningorthodonticsmiles.com</span><span class="browser-pip">⤢</span></span>
+                                <span class="preview-image">
+                                    <img src="assets/projects/winning-smiles.jpg" alt="Winning Orthodontic Smiles website screenshot" width="1348" height="926" loading="lazy" decoding="async">
+                                    <span class="preview-overlay"><span>Enlarge preview</span> <span aria-hidden="true">⤢</span></span>
+                                </span>
+                            </button>
+                            <div class="project-card-body">
+                                <p class="project-category"><span class="technology-dot" aria-hidden="true"></span>WordPress</p>
+                                <h3>Winning Orthodontic Smiles</h3>
+                                <a class="text-link" href="https://www.winningorthodonticsmiles.com/" target="_blank" rel="noopener noreferrer">Visit website</a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col6 screenshot-col reveal" data-category="custom" data-delay="1">
+                        <article class="project-card hover-card">
+                            <button class="project-preview" type="button" aria-label="Enlarge HPR website screenshot" data-project="HPR">
+                                <span class="browser-strip" aria-hidden="true"><span class="browser-dots"><i></i><i></i><i></i></span><span>hpr.com</span><span class="browser-pip">⤢</span></span>
+                                <span class="preview-image">
+                                    <img src="assets/projects/hpr.jpg" alt="HPR website screenshot" width="1348" height="926" loading="lazy" decoding="async">
+                                    <span class="preview-overlay"><span>Enlarge preview</span> <span aria-hidden="true">⤢</span></span>
+                                </span>
+                            </button>
+                            <div class="project-card-body">
+                                <p class="project-category"><span class="technology-dot" aria-hidden="true"></span>HTML / CSS</p>
+                                <h3>HPR</h3>
+                                <a class="text-link" href="https://hpr.com/" target="_blank" rel="noopener noreferrer">Visit website</a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col6 screenshot-col reveal" data-category="wordpress" data-delay="2">
+                        <article class="project-card hover-card">
+                            <button class="project-preview" type="button" aria-label="Enlarge Smile Makers Orthodontics website screenshot" data-project="Smile Makers Orthodontics">
+                                <span class="browser-strip" aria-hidden="true"><span class="browser-dots"><i></i><i></i><i></i></span><span>smilemakersortho.com</span><span class="browser-pip">⤢</span></span>
+                                <span class="preview-image">
+                                    <img src="assets/projects/smile-makers.jpg" alt="Smile Makers Orthodontics website screenshot" width="1348" height="926" loading="lazy" decoding="async">
+                                    <span class="preview-overlay"><span>Enlarge preview</span> <span aria-hidden="true">⤢</span></span>
+                                </span>
+                            </button>
+                            <div class="project-card-body">
+                                <p class="project-category"><span class="technology-dot" aria-hidden="true"></span>WordPress</p>
+                                <h3>Smile Makers Orthodontics</h3>
+                                <a class="text-link" href="https://smilemakersortho.com/" target="_blank" rel="noopener noreferrer">Visit website</a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+                <div class="rowBox">
+                    <div class="col12">
+                        <p id="gallery-empty" class="gallery-empty" hidden>No screenshot is available for this category. Visit the project links below.</p>
+                        <div class="gallery-bottom dflex faicenter fjcsb fwrap mt20">
+                            <p id="gallery-count" class="project-note"></p>
+                            <button id="gallery-more" type="button" class="btn btn-outline btn-small" aria-expanded="false" aria-controls="screenshot-gallery" hidden>Show all screenshots</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="rowBox directory-section mt50">
+                    <div class="col12">
+                        <details class="project-directory-shell" id="directory-shell">
+                            <summary>Complete project directory <span>All original project links</span></summary>
+                            <div class="rowBox project-directory mt20" id="project-directory">
+                                <div class="col12 directory-group reveal" data-category="framework">
+                                    <article class="directory-card">
+                                        <div class="rowBox">
+                                            <div class="col4 directory-title">
+                                                <h4>JavaScript frameworks</h4>
+                                                <p>Angular · Nuxt.js</p>
+                                            </div>
+                                            <div class="col8 directory-links">
+                                                <div class="rowBox">
+                                                    <div class="col6 project-link-col">
+                                                        <div class="project-link unlinked-project">
+                                                            <span><strong>Travel Website and Backend Design</strong><small>Angular</small></span>
+                                                            <span class="project-visit">No URL</span>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col6 project-link-col">
+                                                        <a class="project-link" href="https://www.smileproortho.com/" target="_blank" rel="noopener noreferrer">
+                                                            <span><strong>SMILEPRO Orthodontics</strong><small>Nuxt.js</small></span>
+                                                            <span class="project-visit">Visit</span>
+                                                        </a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </article>
+                                </div>
+                                <div class="col12 directory-group reveal" data-category="wordpress">
+                                    <article class="directory-card">
+                                        <div class="rowBox">
+                                            <div class="col4 directory-title">
+                                                <h4>WordPress websites</h4>
+                                                <p>WordPress · Elementor · ACF · WooCommerce</p>
+                                            </div>
+                                            <div class="col8 directory-links">
+                                                <div class="rowBox">
+                                                    <div class="col6 project-link-col">
+                                                        <a class="project-link" href="https://seoresellerscanada.ca/" target="_blank" rel="noopener noreferrer">
+                                                            <span><strong>SEO Resellers Canada</strong><small>WordPress</small></span>
+                                                            <span class="project-visit">Visit</span>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col6 project-link-col">
+                                                        <a class="project-link" href="https://www.mistahiyacorp.com/" target="_blank" rel="noopener noreferrer">
+                                                            <span><strong>Mista Hiya Corp</strong><small>WordPress</small></span>
+                                                            <span class="project-visit">Visit</span>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col6 project-link-col">
+                                                        <a class="project-link" href="https://whiterockorthodontics.com/" target="_blank" rel="noopener noreferrer">
+                                                            <span><strong>White Rock Orthodontics</strong><small>WordPress</small></span>
+                                                            <span class="project-visit">Visit</span>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col6 project-link-col">
+                                                        <a class="project-link" href="https://www.winningorthodonticsmiles.com/" target="_blank" rel="noopener noreferrer">
+                                                            <span><strong>Winning Orthodontic Smiles</strong><small>WordPress</small></span>
+                                                            <span class="project-visit">Visit</span>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col6 project-link-col">
+                                                        <a class="project-link" href="https://smilemakersortho.com/" target="_blank" rel="noopener noreferrer">
+                                                            <span><strong>Smile Makers Orthodontics</strong><small>WordPress</small></span>
+                                                            <span class="project-visit">Visit</span>
+                                                        </a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </article>
+                                </div>
+                                <div class="col12 directory-group reveal" data-category="elementor">
+                                    <article class="directory-card">
+                                        <div class="rowBox">
+                                            <div class="col4 directory-title">
+                                                <h4>Elementor Pro websites</h4>
+                                                <p>Elementor Pro · ACF · Responsive design</p>
+                                            </div>
+                                            <div class="col8 directory-links">
+                                                <div class="rowBox">
+                                                    <div class="col6 project-link-col">
+                                                        <a class="project-link" href="https://lady-nalani.de/" target="_blank" rel="noopener noreferrer">
+                                                            <span><strong>Lady Nalani</strong><small>Elementor Pro</small></span>
+                                                            <span class="project-visit">Visit</span>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col6 project-link-col">
+                                                        <a class="project-link" href="https://jackieglauch.de/" target="_blank" rel="noopener noreferrer">
+                                                            <span><strong>Jackie Glauch</strong><small>Elementor Pro</small></span>
+                                                            <span class="project-visit">Visit</span>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col6 project-link-col">
+                                                        <a class="project-link" href="https://baluke.com/" target="_blank" rel="noopener noreferrer">
+                                                            <span><strong>Baluke</strong><small>Elementor Pro</small></span>
+                                                            <span class="project-visit">Visit</span>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col6 project-link-col">
+                                                        <a class="project-link" href="https://toastmycurry.com.au/" target="_blank" rel="noopener noreferrer">
+                                                            <span><strong>Toast My Curry</strong><small>Elementor Pro</small></span>
+                                                            <span class="project-visit">Visit</span>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col6 project-link-col">
+                                                        <a class="project-link" href="https://blossomsmilesdental.com/Dentist-L7N-3L1/" target="_blank" rel="noopener noreferrer">
+                                                            <span><strong>Blossom Smiles Dental</strong><small>Elementor Pro</small></span>
+                                                            <span class="project-visit">Visit</span>
+                                                        </a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </article>
+                                </div>
+                                <div class="col12 directory-group reveal" data-category="commerce">
+                                    <article class="directory-card">
+                                        <div class="rowBox">
+                                            <div class="col4 directory-title">
+                                                <h4>WooCommerce projects</h4>
+                                                <p>WooCommerce · Elementor · Payment gateways</p>
+                                            </div>
+                                            <div class="col8 directory-links">
+                                                <div class="rowBox">
+                                                    <div class="col6 project-link-col">
+                                                        <a class="project-link" href="https://toastmycurry.com.au/" target="_blank" rel="noopener noreferrer">
+                                                            <span><strong>Toast My Curry</strong><small>WooCommerce</small></span>
+                                                            <span class="project-visit">Visit</span>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col6 project-link-col">
+                                                        <a class="project-link" href="https://smartsnacks-uae.com/" target="_blank" rel="noopener noreferrer">
+                                                            <span><strong>Smart Snacks UAE</strong><small>WooCommerce</small></span>
+                                                            <span class="project-visit">Visit</span>
+                                                        </a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </article>
+                                </div>
+                                <div class="col12 directory-group reveal" data-category="custom">
+                                    <article class="directory-card">
+                                        <div class="rowBox">
+                                            <div class="col4 directory-title">
+                                                <h4>HTML / CSS / Bootstrap / JS</h4>
+                                                <p>HTML5 · CSS3 · Bootstrap · JavaScript</p>
+                                            </div>
+                                            <div class="col8 directory-links">
+                                                <div class="rowBox">
+                                                    <div class="col6 project-link-col">
+                                                        <a class="project-link" href="https://www.doorvalley.co.uk/" target="_blank" rel="noopener noreferrer">
+                                                            <span><strong>Door Valley</strong><small>HTML / CSS</small></span>
+                                                            <span class="project-visit">Visit</span>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col6 project-link-col">
+                                                        <a class="project-link" href="https://www.learnecore.com/" target="_blank" rel="noopener noreferrer">
+                                                            <span><strong>Learn Ecore</strong><small>HTML / CSS</small></span>
+                                                            <span class="project-visit">Visit</span>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col6 project-link-col">
+                                                        <a class="project-link" href="https://hifiracks.in/" target="_blank" rel="noopener noreferrer">
+                                                            <span><strong>HiFi Racks</strong><small>HTML / CSS</small></span>
+                                                            <span class="project-visit">Visit</span>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col6 project-link-col">
+                                                        <a class="project-link" href="https://advuspartners.com/" target="_blank" rel="noopener noreferrer">
+                                                            <span><strong>Advus Partners</strong><small>HTML / CSS</small></span>
+                                                            <span class="project-visit">Visit</span>
+                                                        </a>
+                                                    </div>
+                                                    <div class="col6 project-link-col">
+                                                        <a class="project-link" href="https://hpr.com/" target="_blank" rel="noopener noreferrer">
+                                                            <span><strong>HPR</strong><small>HTML / CSS</small></span>
+                                                            <span class="project-visit">Visit</span>
+                                                        </a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </article>
+                                </div>
+                            </div>
+                        </details>
+                    </div>
+                </div>
+                <div class="rowBox">
+                    <div class="col12">
+                        <p class="project-note mt15">Screenshots captured from the live websites on 24 December 2026. Some sites could not be captured; their original links are retained. The travel project has no supplied URL.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-<h2 id="experience">Experience</h2>
-<p>Sr. Web Designer :: Green Byte Web Pvt Ltd | 27 March 2019 – Present 
-Web Designer :: N2N Systems Pvt Ltd | 5 May 2016 – 15 Nov 2018</p>
+        <!-- Technical skills -->
+        <section class="section-space chapter skills" id="skills">
+            <div class="containerBox">
+                <div class="rowBox section-heading faicenter">
+                    <div class="col7 reveal">
+                        <p class="eyebrow mb15">Technical expertise</p>
+                        <h2 class="section-title">Tools of the <span>trade.</span></h2>
+                    </div>
+                    <div class="col5 reveal" data-delay="1">
+                        <p class="section-intro">My toolkit spans frontend development, CMS platforms, design software and performance tools.</p>
+                    </div>
+                </div>
+                <div class="rowBox skills-row">
+                    <div class="col4 skill-col reveal" data-delay="0">
+                        <article class="skill-card hover-card">
+                            <span class="skill-icon" aria-hidden="true">WP</span>
+                            <h3 class="mt20 mb20">CMS &amp; page builders</h3>
+                            <div class="tag-list">
+                                <span>WordPress</span>
+                                <span>WooCommerce</span>
+                                <span>Elementor Pro</span>
+                                <span>Divi Builder</span>
+                                <span>Advanced Custom Fields (ACF)</span>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col4 skill-col reveal" data-delay="1">
+                        <article class="skill-card hover-card">
+                            <span class="skill-icon" aria-hidden="true">&lt;/&gt;</span>
+                            <h3 class="mt20 mb20">Frontend development</h3>
+                            <div class="tag-list">
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                                <span>JavaScript (ES6+)</span>
+                                <span>jQuery</span>
+                                <span>Bootstrap</span>
+                                <span>Responsive Design</span>
+                                <span>CSS Grid</span>
+                                <span>Flexbox</span>
+                                <span>SASS</span>
+                                <span>LESS</span>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col4 skill-col reveal" data-delay="2">
+                        <article class="skill-card hover-card">
+                            <span class="skill-icon" aria-hidden="true">JS</span>
+                            <h3 class="mt20 mb20">JavaScript frameworks</h3>
+                            <div class="tag-list">
+                                <span>React.js</span>
+                                <span>Vue.js</span>
+                                <span>Next.js</span>
+                                <span>Nuxt.js</span>
+                                <span>Angular</span>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col6 skill-col reveal" data-delay="0">
+                        <article class="skill-card hover-card">
+                            <span class="skill-icon" aria-hidden="true">UI</span>
+                            <h3 class="mt20 mb20">UI &amp; design tools</h3>
+                            <div class="tag-list">
+                                <span>Figma</span>
+                                <span>Adobe Photoshop</span>
+                                <span>Adobe Illustrator</span>
+                                <span>Adobe XD</span>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col6 skill-col reveal" data-delay="1">
+                        <article class="skill-card hover-card">
+                            <span class="skill-icon" aria-hidden="true">GIT</span>
+                            <h3 class="mt20 mb20">Development tools</h3>
+                            <div class="tag-list">
+                                <span>Git</span>
+                                <span>GitHub</span>
+                                <span>VS Code</span>
+                                <span>Chrome DevTools</span>
+                                <span>Lighthouse</span>
+                                <span>cPanel</span>
+                                <span>FileZilla</span>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-<h2 id="projects">Projects</h2>
-<ul>
-  <li>JavaScript Framework Projects 
-– Travel Website and Backend Design — Angular 
-– SMILEPRO Orthodontics — Nuxt.js</li>
-  <li>WordPress Websites 
-– SEO Resellers Canada, Mista Hiya Corp, White Rock Orthodontics, Winning Orthodontic Smiles, Smile Makers Orthodontics 
-– Tech Stack: WordPress, Elementor, ACF, WooCommerce</li>
-  <li>Elementor Pro Websites 
-– Lady Nalani, Jackie Glauch, Baluke, Toast My Curry, Blossom Smiles Dental 
-– Tech Stack: Elementor Pro, ACF, Responsive Design</li>
-  <li>WooCommerce Projects 
-– Toast My Curry, Smart Snacks UAE 
-– Tech Stack: WooCommerce, Elementor, Payment Gateway Integration</li>
-  <li>HTML / Bootstrap / Custom CSS &amp; JS 
-– Door Valley, Learn Ecore, HiFi Racks, Advus Partners, HPR
-– Tech Stack: HTML5, CSS3, Bootstrap, JavaScript</li>
-</ul>
+        <!-- Experience -->
+        <section class="section-space chapter experience" id="experience">
+            <div class="containerBox">
+                <div class="rowBox section-heading">
+                    <div class="col12 reveal">
+                        <p class="eyebrow mb15">Professional experience</p>
+                        <h2 class="section-title">A career in <span>creation.</span></h2>
+                    </div>
+                </div>
+                <div class="rowBox experience-row reveal">
+                    <div class="col4 experience-meta">
+                        <p class="experience-date">27 March 2019 — Present</p>
+                        <p class="current-role">Current role</p>
+                    </div>
+                    <div class="col8">
+                        <article class="experience-card hover-card">
+                            <h3>Sr. Web Designer</h3>
+                            <h4 class="mt10 mb20">Green Byte Web Pvt Ltd</h4>
+                            <ul class="check-list">
+                                <li>Developed and maintained 100+ WordPress websites using Elementor Pro, Divi and ACF.</li>
+                                <li>Converted Figma, XD, PSD and PDF designs into responsive, pixel-perfect websites.</li>
+                                <li>Built and customized WooCommerce stores with smooth shopping and checkout experiences.</li>
+                                <li>Created responsive and user-friendly interfaces with HTML5, CSS3, JavaScript, jQuery and Bootstrap.</li>
+                                <li>Improved website speed, Core Web Vitals, SEO and mobile performance.</li>
+                                <li>Developed reusable Elementor templates and custom ACF components.</li>
+                                <li>Handled website maintenance, bug fixing, security updates and UI improvements.</li>
+                                <li>Worked on frontend projects using React.js, Vue.js, Nuxt.js, Next.js and Angular.</li>
+                                <li>Collaborated with designers, QA teams, project managers and international clients.</li>
+                            </ul>
+                        </article>
+                    </div>
+                </div>
+                <div class="rowBox experience-row reveal mt30">
+                    <div class="col4 experience-meta">
+                        <p class="experience-date">5 May 2016 — 15 Nov 2018</p>
+                    </div>
+                    <div class="col8">
+                        <article class="experience-card hover-card">
+                            <h3>Web Designer</h3>
+                            <h4 class="mt10 mb20">N2N Systems Pvt Ltd</h4>
+                            <ul class="check-list">
+                                <li>Developed responsive and user-friendly HTML5 websites and templates.</li>
+                                <li>Converted PSD designs into pixel-perfect, responsive HTML templates.</li>
+                                <li>Ensured cross-browser compatibility, W3C standards and accessibility.</li>
+                                <li>Worked closely with clients and development teams to deliver projects on time.</li>
+                            </ul>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-<h2 id="contact">contact</h2>
-<ul>
-  <li>GitHub :: https://github.com/skp-1991</li>
-  <li>Email :: 1991sushilpandey@gmail.com</li>
-</ul>
+        <!-- Education, strengths and languages -->
+        <section class="section-space chapter education" id="education">
+            <div class="containerBox">
+                <div class="rowBox section-heading">
+                    <div class="col12 reveal">
+                        <p class="eyebrow mb15">Education &amp; strengths</p>
+                        <h2 class="section-title">Beyond the <span>code.</span></h2>
+                    </div>
+                </div>
+                <div class="rowBox education-row">
+                    <div class="col6 reveal">
+                        <article class="education-card hover-card">
+                            <h3 class="subheading mb20">Academic qualifications</h3>
+                            <div class="qualification dflex faicenter fjcsb">
+                                <div><h4>Bachelor of Computer Applications (BCA)</h4><p>HNBG University</p></div>
+                                <strong>68.0%</strong>
+                            </div>
+                            <div class="qualification dflex faicenter fjcsb">
+                                <div><h4>12th · Senior Secondary Education</h4><p>RKYI College</p></div>
+                                <strong>55.0%</strong>
+                            </div>
+                            <div class="qualification dflex faicenter fjcsb">
+                                <div><h4>10th · Secondary Education</h4><p>RKYI College</p></div>
+                                <strong>51.0%</strong>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col6 reveal" data-delay="1">
+                        <article class="education-card hover-card">
+                            <h3 class="subheading mb20">Professional strengths</h3>
+                            <div class="tag-list mb30">
+                                <span>Leadership</span><span>Problem solving</span><span>Team collaboration</span>
+                                <span>Time management</span><span>Fast learner</span><span>Client communication</span>
+                                <span>Attention to detail</span><span>Adaptability</span>
+                            </div>
+                            <h3 class="subheading mb15">Languages</h3>
+                            <div class="tag-list"><span>English</span><span>Hindi</span></div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
 
+        <!-- Contact -->
+        <section class="contact section-space chapter" id="contact">
+            <div class="containerBox">
+                <div class="rowBox faicenter contact-row">
+                    <div class="col7 reveal">
+                        <p class="eyebrow mb15">Get in touch</p>
+                        <h2 class="section-title">Let's build<br>something <span>great.</span></h2>
+                        <p class="contact-description mt20 mb30">Connect with me for website design, WordPress development, frontend opportunities or your next project.</p>
+                        <a class="btn" href="mailto:1991sushilpandey@gmail.com">Send me an email</a>
+                    </div>
+                    <div class="col5 reveal" data-delay="1">
+                        <div class="contact-list">
+                            <a class="contact-item" href="mailto:1991sushilpandey@gmail.com">
+                                <span class="contact-icon" aria-hidden="true">@</span>
+                                <span><small>Email</small><strong>1991sushilpandey@gmail.com</strong></span>
+                            </a>
+                            <a class="contact-item" href="tel:+919560653606">
+                                <span class="contact-icon" aria-hidden="true">☎</span>
+                                <span><small>Phone</small><strong>+91 95606 53606</strong></span>
+                            </a>
+                            <a class="contact-item" href="https://www.linkedin.com/in/sushil-kumar-pandey-13740256/" target="_blank" rel="noopener noreferrer">
+                                <span class="contact-icon" aria-hidden="true">in</span>
+                                <span><small>LinkedIn</small><strong>Sushil Kumar Pandey</strong></span>
+                            </a>
+                            <div class="contact-item">
+                                <span class="contact-icon" aria-hidden="true">⌖</span>
+                                <span><small>Location</small><strong>Noida, Uttar Pradesh, India</strong></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
 
-      
-    </div>
-  </body>
+    <!-- Screenshot preview — accessible native dialog. -->
+    <dialog id="preview-dialog" class="preview-dialog" aria-labelledby="preview-title">
+        <div class="preview-dialog-header">
+            <h3 id="preview-title"></h3>
+            <button id="preview-close" type="button" class="preview-close" aria-label="Close screenshot preview" title="Close screenshot preview">×</button>
+        </div>
+        <img id="preview-full" alt="">
+        <div class="preview-dialog-footer">
+            <p>Live website screenshot</p>
+            <a id="preview-visit" class="text-link" target="_blank" rel="noopener noreferrer">Visit website</a>
+        </div>
+    </dialog>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="containerBox">
+            <div class="rowBox faicenter footer-row">
+                <div class="col4">
+                    <a class="brand dflex faicenter" href="#top">
+                        <span class="brand-mark">SP<span>.</span></span>
+                        <span class="brand-text">Sushil Kumar Pandey</span>
+                    </a>
+                </div>
+                <div class="col4 text-center copyright">© <span id="year">2026</span> Sushil Kumar Pandey</div>
+                <div class="col4 text-right footer-download"><a class="text-link" href="assets/sushil-kumar-pandey-resume.pdf" download>Download Resume</a></div>
+            </div>
+        </div>
+    </footer>
+    <a id="button" href="#top" aria-label="Back to top" title="Back to top"><span aria-hidden="true">↑</span></a>
+</body>
 </html>
